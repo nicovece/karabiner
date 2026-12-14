@@ -101,11 +101,12 @@ const rules: KarabinerRules[] = [
     a: {
       r: app("Arc"),
       g: app("Ghostty"),
-      c: app("Google Chrome"),
+      f: app("Google Chrome"),
       v: app("Visual Studio Code"),
       d: app("Zed"),
       s: app("Slack"),
-      t: app("Timemator"),
+      c: app("Claude"),
+      t: app("ChatGPT"),
       // Open todo list managed via *H*ypersonic
       h: open(
         "notion://www.notion.so/stellatehq/7b33b924746647499d906c55f89d5026"
@@ -523,15 +524,15 @@ const rules: KarabinerRules[] = [
 
     // c = Musi*c* which isn't "m" because we want it to be on the left hand
     q: {
-      p: {
-        to: [{ key_code: "play_or_pause" }],
-      },
-      n: {
-        to: [{ key_code: "fastforward" }],
-      },
-      b: {
-        to: [{ key_code: "rewind" }],
-      },
+     // p: {
+     //   to: [{ key_code: "play_or_pause" }]
+     // },
+     // n: {
+     //   to: [{ key_code: "fastforward" }],
+     // },
+     // b: {
+     //   to: [{ key_code: "rewind" }],
+     // },
     },
 
     // r = "Raycast"
